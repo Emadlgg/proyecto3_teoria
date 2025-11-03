@@ -1,0 +1,25 @@
+{
+  "estados": [
+    "q0", "q_leer_llave", "q_validar_llave", "q_convertir_llave",
+    "q_buscar_separador", "q_procesar_mensaje", "q_leer_caracter",
+    "q_verificar_letra", "q_es_espacio", "q_calcular_shift",
+    "q_aplicar_shift", "q_escribir_resultado", "q_siguiente",
+    "q_aceptar", "q_error"
+  ],
+  "alfabeto_input": [
+    "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+    "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z",
+    "0", "1", "2", "3", "4", "5", "6", "7", "8", "9",
+    "#", " ", "."
+  ],
+  "alfabeto_cinta": [
+    "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+    "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z",
+    "0", "1", "2", "3", "4", "5", "6", "7", "8", "9",
+    "#", " ", ".", "_", "X", "|"
+  ],
+  "estado_inicial": "q0",
+  "estados_aceptacion": ["q_aceptar"],
+  "simbolo_blanco": "_",
+  "transiciones": {}
+}
